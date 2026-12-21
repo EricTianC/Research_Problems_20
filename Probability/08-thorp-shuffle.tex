@@ -1,0 +1,31 @@
+\documentclass[11pt]{article}
+\input{../layout.tex}
+\def\paperurl{https://github.com/openai/math/blob/main/preprints/Optimal-order-mixing-of-the-Thorp-shuffle-September-26-2026/paper.pdf}
+\begin{document}
+\sheet{08}{Markov Chains}{238}{The mixing time of the Thorp shuffle}
+Let $N=2^d$ with $d\ge1$. A deck is an ordered list of $N$ distinct
+cards. One complete Thorp shuffle splits the deck in half and pairs the
+card at position $i$ with the card at position $i+N/2$ for each
+$1\le i\le N/2$.
+
+Independently for each pair, choose either order with probability
+$1/2$. Concatenate the pairs in increasing order of $i$. Use fresh
+independent choices in each successive shuffle.
+
+Let $P$ be the transition matrix on $S_N$ and $\pi$ the uniform law.
+For probability measures on $S_N$, put
+\[
+ \|\mu-\nu\|_{\mathrm{TV}}
+ =\tfrac12\sum_{\sigma\in S_N}|\mu(\sigma)-\nu(\sigma)|.
+\]
+Define the mixing time of the entire deck by
+\[
+ t_{\mathrm{mix}}(d)=\min\Big\{t\in\Z_{\ge0}:
+ \max_{\sigma\in S_N}\|P^t(\sigma,\cdot)-\pi\|_{\mathrm{TV}}
+ \le\tfrac14\Big\}.
+\]
+
+\task Establish matching upper and lower bounds of order $d$ for
+$t_{\mathrm{mix}}(d)$. The bounds must control the joint permutation
+of all $2^d$ cards, including their dependencies.
+\end{document}

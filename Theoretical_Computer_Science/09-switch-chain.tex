@@ -1,0 +1,30 @@
+\documentclass[11pt]{article}
+\input{../layout.tex}
+\def\paperurl{https://github.com/openai/math/blob/main/preprints/Polynomial-Mixing-of-the-Switch-Chain-for-Every-Graphical-Degree-Sequence-September-25-2026/main.pdf}
+\begin{document}
+\sheet{09}{Randomized Algorithms}{131}{The switch chain for a prescribed degree sequence}
+Let $n\ge4$ and let $\mathbf d=(d_1,\ldots,d_n)$ be a graphical
+degree sequence. Write $\Omega_{\mathbf d}$ for the nonempty set of
+simple undirected graphs on $[n]$ with vertex $i$ of degree $d_i$.
+Let $\pi$ be uniform on this set.
+
+A step of a Markov chain leaves the graph unchanged with probability
+$1/2$. Otherwise choose four distinct vertices as a uniform unordered
+set. Among the three perfect matchings of these vertices, choose an
+ordered pair $(F,F')$ of distinct matchings uniformly.
+
+If both edges of $F$ are present and both edges of $F'$ are absent,
+replace $F$ by $F'$. In every other case keep the graph unchanged.
+Write $P$ for this transition kernel and set
+\[
+ D(t)=\max_{G\in\Omega_{\mathbf d}}\frac12
+ \sum_{H\in\Omega_{\mathbf d}} |P^t(G,H)-\pi(H)|.
+\]
+
+\task Prove a polynomial mixing-time bound uniform over all graphical
+degree sequences. More precisely, show that
+\[
+ \min\{t\in\Z_{\ge0}:D(t)\le1/4\}\le 2n^8.
+\]
+Allow arbitrary sparsity and arbitrary variation among the degrees.
+\end{document}

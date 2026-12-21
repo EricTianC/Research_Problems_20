@@ -1,0 +1,31 @@
+\documentclass[11pt]{article}
+\input{../layout.tex}
+\def\paperurl{https://github.com/openai/math/blob/main/preprints/Critical-bond-and-site-percolation-on-the-cubic-lattice-September-24-2026/paper.pdf}
+\begin{document}
+\sheet{12}{Percolation}{213}{Critical percolation on the cubic lattice}
+On the cubic lattice $\Z^3$, join vertices whose difference has
+$\ell^1$ norm one. Consider two independent-percolation models, each
+with parameter $p\in[0,1]$.
+
+\textbf{Bond model.} Open each edge independently with probability
+$p$. A path is open if all its edges are open.
+
+\textbf{Site model.} Open each vertex independently with probability
+$p$. A path is open if all its vertices are open, including the
+endpoints.
+
+For either model, let $C(0)$ consist of all vertices connected to the
+origin by an open path. In the site model take $C(0)=\varnothing$
+when the origin is closed. Define separately for each model
+\[
+ \theta(p)=\Prob_p(|C(0)|=\infty),\qquad
+ p_c=\inf\{p\in[0,1]:\theta(p)>0\}.
+\]
+
+\task Prove for both models that
+\[
+ \theta(p_c)=0.
+\]
+Equivalently, show that almost surely there is no infinite open
+cluster at the respective critical parameter.
+\end{document}

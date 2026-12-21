@@ -1,0 +1,30 @@
+\documentclass[11pt]{article}
+\input{../layout.tex}
+\def\paperurl{https://github.com/openai/math/blob/main/preprints/The-periodic-spin-one-Haldane-gap-September-24-2026/paper.pdf}
+\begin{document}
+\sheet{16}{Quantum Spin Systems}{268}{The Haldane gap on even periodic chains}
+Let $S^x,S^y,S^z$ be the self-adjoint spin-one matrices on
+$\mathbb C^3$. Use the irreducible representation normalized by
+\[
+ [S^x,S^y]=\mathrm i S^z
+ \quad\text{and cyclic permutations},\qquad
+ (S^x)^2+(S^y)^2+(S^z)^2=2I.
+\]
+For even $L\ge4$, put a spin at each site of a ring and let $S_j^a$
+act on factor $j$ of $(\mathbb C^3)^{\otimes L}$ and as the identity
+elsewhere. The antiferromagnetic Heisenberg Hamiltonian is
+\[
+ H_L=\sum_{j=0}^{L-1}\sum_{a\in\{x,y,z\}} S_j^a S_{j+1}^a,
+ \qquad S_L^a=S_0^a .
+\]
+Let $E_0(L)$ be its lowest eigenvalue and $E_1(L)$ its least eigenvalue
+strictly above $E_0(L)$. Write $\gamma_L=E_1(L)-E_0(L)$.
+
+\task Establish the Haldane gap in the even-periodic setting,
+\[
+ \liminf_{\substack{L\to\infty\\L\ \mathrm{even}}}\gamma_L>0 .
+\]
+In particular, give a positive lower bound independent of $L$ for
+all sufficiently large even rings. Work with the displayed bilinear
+interaction and no extra fields or boundary terms.
+\end{document}
