@@ -1,5 +1,7 @@
 # Research Problems
 
+> This repository has been archived. Further contributions are maintained in [Research_Problems](https://github.com/EricTianC/Research_Problems).
+
 Twenty one-page research problems in theoretical computer science, probability and mathematical physics, selected from the original 722 [OpenAI Math manuscripts](https://github.com/openai/math/blob/main/CONTENTS.md). Each sheet poses one central question from the selected paper. Its LaTeX source is beside the PDF.
 
 The numbers 01–20 follow our reading list. Select a title for the problem or its OpenAI ID for the exact source PDF. Lean links describe the **family** and may cover a different paper or only part of the result. A dash means no family note was found. For an independent attempt, share the output of `make blind` without this index.
